@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "drKa8yyIjz9317KLuHtKM1MltCUWLLfHdLcNISKrzbcPmquiJjP4f07qYrpQ6Dx2A2tK3rqfg1vP05skhGkLHg==",
+  "success": true,
+  "projectFilePath": "/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/Ticketmaster.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/matheus-tambosi/.nuget/packages/closedxml/0.105.0/closedxml.0.105.0.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/closedxml.parser/2.0.0/closedxml.parser.2.0.0.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/documentformat.openxml/3.1.1/documentformat.openxml.3.1.1.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/documentformat.openxml.framework/3.1.1/documentformat.openxml.framework.3.1.1.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/excelnumberformat/1.1.0/excelnumberformat.1.1.0.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/rbush.signed/4.0.0/rbush.signed.4.0.0.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/sixlabors.fonts/1.0.0/sixlabors.fonts.1.0.0.nupkg.sha512",
+    "/home/matheus-tambosi/.nuget/packages/system.io.packaging/8.0.1/system.io.packaging.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

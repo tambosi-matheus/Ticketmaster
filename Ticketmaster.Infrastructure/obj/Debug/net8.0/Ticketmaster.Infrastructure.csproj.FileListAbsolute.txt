@@ -1,0 +1,17 @@
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Infrastructure.deps.json
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Infrastructure.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Infrastructure.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Application.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Domain.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Application.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/bin/Debug/net8.0/Ticketmaster.Domain.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.csproj.AssemblyReference.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.AssemblyInfoInputs.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.AssemblyInfo.cs
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.csproj.CoreCompileInputs.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.csproj.CopyComplete
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/refint/Ticketmaster.Infrastructure.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/Ticketmaster.Infrastructure.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Infrastructure/obj/Debug/net8.0/ref/Ticketmaster.Infrastructure.dll

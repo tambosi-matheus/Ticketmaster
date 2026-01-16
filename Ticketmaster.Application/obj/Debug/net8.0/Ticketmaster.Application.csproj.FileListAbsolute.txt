@@ -1,0 +1,15 @@
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/bin/Debug/net8.0/Ticketmaster.Application.deps.json
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/bin/Debug/net8.0/Ticketmaster.Application.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/bin/Debug/net8.0/Ticketmaster.Application.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/bin/Debug/net8.0/Ticketmaster.Domain.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/bin/Debug/net8.0/Ticketmaster.Domain.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.csproj.AssemblyReference.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.AssemblyInfoInputs.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.AssemblyInfo.cs
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.csproj.CoreCompileInputs.cache
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.csproj.CopyComplete
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/refint/Ticketmaster.Application.dll
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/Ticketmaster.Application.pdb
+/home/matheus-tambosi/B10/TicketmasterChallenge/Ticketmaster.Application/obj/Debug/net8.0/ref/Ticketmaster.Application.dll

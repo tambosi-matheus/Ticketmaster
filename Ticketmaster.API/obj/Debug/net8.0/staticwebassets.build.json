@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "qjWOtDVp6O698H5scM5YWcuGO92YiFfNNVrWrHXb5gM=",
+  "Source": "Ticketmaster.API",
+  "BasePath": "_content/Ticketmaster.API",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}
